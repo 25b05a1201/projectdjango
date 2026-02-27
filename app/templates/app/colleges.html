@@ -1,0 +1,17 @@
+{% extends 'app/base.html' %}
+ {% load static %}
+{% block content %}
+<div style="background-color: lightblue;text-align: center;">
+    <h1 style="color: white;">Welcome to Django College Page</h1>
+   
+   <img src="{% static 'app/anime.jpg' %}" alt="anime" width="100">
+
+    <h2>Colleges</h2>
+   <ul sytle="list-style-type: none; padding: 0;">
+    {% for c in colleges %}
+        <li>{{ c }}</li>
+    {% endfor %}
+</ul>
+
+</div>
+{% endblock %}
